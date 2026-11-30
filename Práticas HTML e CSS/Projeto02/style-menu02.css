@@ -1,0 +1,85 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+nav {
+    background-color: #1a85a0;
+}
+/* Logomarca à esquerda */
+.logo {
+    float: left;
+    padding: 5px 20px;
+}
+
+.logo img {
+    width: 120px;
+    height: 45px;
+    object-fit: contain;
+}
+
+/* Lista do menu */
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    float: right;
+}
+
+/* Itens do menu */
+nav li {
+    float: left;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+}
+
+nav a:hover {
+    background-color: #40596d;
+}
+
+/* Limpeza dos floats */
+nav::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.banner {
+    width: 100vw;
+    height: 90vh;
+    /* background-color: blue; */
+    background-image: url("imagens/montanha.jpg");
+    /* background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(imagens/montanha.jpg); */
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+
+    /* background-size: cover; /* Dica: 'cover' evita que a imagem fique distorcida */
+    /* background-position: center; */
+    
+    color: white;
+    font-size: 3rem; /* 3 vezes o valor do font-size do HTML (16px) */
+
+    /* centralizar o texto na horizontal e vertical do banner */
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Conteúdo */
+.conteudo {
+    padding: 20px;
+}
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}

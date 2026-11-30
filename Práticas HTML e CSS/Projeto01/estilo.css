@@ -1,0 +1,44 @@
+body{
+	background-color: rgb(182, 180, 180);
+}
+header {
+    border: 3px solid black;
+    border-radius: 30px;
+    height: 90px;
+    /* background-color: black; */
+    background-image: linear-gradient(to bottom, #0836b6, #175de0);
+    color: lightgray;
+    font-size: 22px;
+    text-align: center;
+}
+
+section {
+    border: 2px solid black;
+    border-radius: 20px;
+    height: 80px;
+    margin: 50px;
+    /* margin-top: 20px;
+    margin-left: 50px; */
+    text-align: center;
+    color: rgb(235, 233, 233);
+    font-size: 26px;
+    padding-top: 30px;
+    background-color: rgb(155, 17, 17);
+}
+#sec02{
+	background-color: rgb(7, 109, 15);
+	border-radius: 200px;
+}
+#sec03{
+	background-color: rgb(17, 17, 155);
+	border-radius: 5px;
+}
+#sec04{
+	height: 160px;
+}
+.formatFont{
+	font-size: 30px;
+	color: rgb(216, 215, 215);
+	font-family: Franklin Gothic ;
+	font-weight: bold;
+}

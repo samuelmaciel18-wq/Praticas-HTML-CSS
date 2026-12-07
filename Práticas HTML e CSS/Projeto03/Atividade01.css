@@ -1,0 +1,10 @@
+body {
+    background-color: #e05353;
+    text-align: center;
+    width: fit-content;
+    margin: 80px auto 0;
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 10px;
+    font-family: Franklin Gothic;
+}
